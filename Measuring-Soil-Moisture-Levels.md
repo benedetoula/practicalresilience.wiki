@@ -3,6 +3,8 @@ In this guide we are going to discuss how to take analog readings from a capacit
 # What is a Soil Moisture sensor 
 Most low cost soil sensors are **resistive style**, where there's two prongs and the sensor measures the conductivity between the two. These work OK at first, but eventually start to oxidize because of the exposed metal. 
 
+![]('/respics/images.jpeg')
+
 **Capacitive measurements** use only one probe, don't have any exposed metal, and don't introduce DC currents into your plants. It uses the built in capacitive touch measurement system built into the chip and exploits the dielectric properties of water in soil.
 
 # How to read a Soil Moisture sensor
