@@ -1,13 +1,11 @@
-# Measuring Soil Moisture with Arduino and other microcontrollers
-
 In this guide we are going to discuss how to take analog readings from a capacitive soil moisture sensor with your Arduino or other Arduino IDE compatible microcontroller platform. 
 
-## What is a Soil Moisture sensor 
+# What is a Soil Moisture sensor 
 Most low cost soil sensors are **resistive style**, where there's two prongs and the sensor measures the conductivity between the two. These work OK at first, but eventually start to oxidize because of the exposed metal. 
 
 **Capacitive measurements** use only one probe, don't have any exposed metal, and don't introduce DC currents into your plants. It uses the built in capacitive touch measurement system built into the chip and exploits the dielectric properties of water in soil.
 
-## How to read a Soil Moisture sensor
+# How to read a Soil Moisture sensor
 To read a capacitive soil moisture sensor is as easy as reading any Analog sensor using the function `analogRead()`. 
 
 This example code should help get acquainted with your sensor: 
